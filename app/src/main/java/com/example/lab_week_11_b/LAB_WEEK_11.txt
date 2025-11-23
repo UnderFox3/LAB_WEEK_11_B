@@ -1,0 +1,11 @@
+1. fun insertImageToStore(fileInfo: FileInfo?) {
+           fileInfo?.let {
+               insertToStore(
+                   fileInfo,
+                   mediaContentHelper.getImageContentUri(),
+                   mediaContentHelper.generateImageContentValues(it)
+               )
+           }
+       }
+
+2. Unique photos and videos. Menujukkan tempat dimana lokasi file.
